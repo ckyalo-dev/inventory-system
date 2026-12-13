@@ -40,3 +40,19 @@ python cli.py find --name "almond milk"
 pytest -v
 ```
 External API calls are mocked with `unittest.mock`; no network needed.
+
+## Run
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+flask --app app run
+```
+
+In a second terminal:
+
+```bash
+source .venv/bin/activate
+python cli.py list
+```
